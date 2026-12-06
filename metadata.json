@@ -1,0 +1,8 @@
+{
+  "name": "Remix MorphoTensor Visualizer",
+  "description": "An interactive geometric calculator for non-linear homotopy, tensor inversion, and visualizing complex differential manifolds through intuitive animated algebra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
